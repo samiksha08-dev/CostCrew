@@ -1,5 +1,7 @@
 # CostCrew — The Crew Hub (UI milestones 01 and 04)
 
+CostCrew is a fun, modern expense-sharing web application that helps friends manage group outing expenses, split bills fairly, and settle debts effortlessly.
+
 A responsive, front-end-only dashboard prototype based on the supplied CostCrew UI reference.
 
 ## Run it
