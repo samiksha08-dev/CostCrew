@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#effaf7">
+  <meta name="description" content="CostCrew — Make memories, not spreadsheets.">
+  <title>CostCrew · The Crew Hub</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/costcrew-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="CostCrew home">
+        <span class="brand-mark">✳</span>
+        <span>CostCrew<span class="brand-period">.</span></span>
+      </a>
+      <div class="sidebar-label">YOUR SPACE</div>
+      <nav class="side-nav">
+        <button class="nav-link active" data-view="home"><span class="nav-icon">⌂</span> Home</button>
+        <button class="nav-link" data-action="new"><span class="nav-icon plus-icon">＋</span> New plan</button>
+        <button class="nav-link" data-view="history"><span class="nav-icon">▣</span> Memories</button>
+      </nav>
+      <div class="sidebar-note">
+        <span class="note-sparkle">✦</span>
+        <strong>Good times, shared costs.</strong>
+        <span>Keep the memories. We'll handle the math.</span>
+      </div>
+      <button class="profile-link" data-action="profile">
+        <span class="avatar avatar-you">S</span>
+        <span class="profile-copy"><strong>Your profile</strong><small>Personal space</small></span>
+        <span class="profile-more">•••</span>
+      </button>
+    </aside>
+
+    <main class="main-content" id="home">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">✳</span><strong>CostCrew<span class="brand-period">.</span></strong></div>
+        <div class="topbar-right">
+          <span class="today-label" id="today-label">YOUR CREW, YOUR MEMORIES</span>
+          <button class="icon-button theme-toggle" id="theme-toggle" aria-label="Switch to dark theme" title="Toggle theme">☼</button>
+          <button class="avatar avatar-you top-avatar" data-action="profile" aria-label="Open profile">S</button>
+        </div>
+      </header>
+
+      <section class="welcome-row">
+        <div>
+          <p class="eyebrow">THE CREW HUB <span>✦</span></p>
+          <h1>Hey, Sam! <span class="wave">👋</span></h1>
+          <p class="welcome-subtitle">What's the plan? Something fun, we hope. <span>🥳</span></p>
+        </div>
+        <div class="welcome-doodle" aria-hidden="true"><span>✳</span><span>〰</span><span>✦</span></div>
+      </section>
+
+      <button class="create-banner" id="open-create" type="button">
+        <span class="banner-sticker sticker-camera" aria-hidden="true">📸</span>
+        <span class="banner-copy">
+          <span class="banner-kicker">GOT A PLAN?</span>
+          <strong>Start a new hangout!</strong>
+          <span class="banner-caption">Bring your people together <span>→</span></span>
+        </span>
+        <span class="banner-sticker sticker-glasses" aria-hidden="true">🕶️</span>
+        <span class="banner-scribble" aria-hidden="true">✳</span>
+      </button>
+
+      <section class="hangouts-section" aria-labelledby="active-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">GOOD TIMES IN PROGRESS</p>
+            <h2 id="active-heading">Active hangouts <span class="heading-emoji">🎉</span></h2>
+          </div>
+          <span class="count-pill" id="active-count">3 plans</span>
+        </div>
+        <div class="hangout-grid" id="active-grid">
+          <article class="hangout-card" data-title="Cafe Hop & Brunch" data-status="active" style="--card-image:url('https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1100&q=85')">
+            <button class="card-image" type="button" aria-label="Open Cafe Hop and Brunch">
+              <span class="card-topline"><span class="status-dot"></span> ACTIVE</span>
+              <span class="card-title">Cafe Hop &amp; Brunch</span>
+              <span class="card-bottom"><span>☕ Weekend treat</span><span>↗</span></span>
+            </button>
+            <div class="card-meta">
+              <div class="avatar-stack" aria-label="4 friends"><span class="mini-avatar mini-a">A</span><span class="mini-avatar mini-b">P</span><span class="mini-avatar mini-c">K</span><span class="mini-avatar mini-d">R</span></div>
+              <span class="member-count">4 friends</span>
+              <span class="card-date">Today</span>
+            </div>
+          </article>
+
+          <article class="hangout-card" data-title="Weekend Surf" data-status="active" style="--card-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1100&q=85')">
+            <button class="card-image" type="button" aria-label="Open Weekend Surf">
+              <span class="card-topline"><span class="status-dot"></span> ACTIVE</span>
+              <span class="card-title">Weekend Surf</span>
+              <span class="card-bottom"><span>🌊 Chasing waves</span><span>↗</span></span>
+            </button>
+            <div class="card-meta">
+              <div class="avatar-stack" aria-label="6 friends"><span class="mini-avatar mini-e">M</span><span class="mini-avatar mini-f">N</span><span class="mini-avatar mini-g">S</span><span class="mini-avatar mini-h">+3</span></div>
+              <span class="member-count">6 friends</span>
+              <span class="card-date">Sat, Nov 16</span>
+            </div>
+          </article>
+
+          <article class="hangout-card" data-title="Goa Road Trip" data-status="active" style="--card-image:url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1100&q=85')">
+            <button class="card-image" type="button" aria-label="Open Goa Road Trip">
+              <span class="card-topline"><span class="status-dot"></span> ACTIVE</span>
+              <span class="card-title">Goa Road Trip</span>
+              <span class="card-bottom"><span>🚗 The long way round</span><span>↗</span></span>
+            </button>
+            <div class="card-meta">
+              <div class="avatar-stack" aria-label="5 friends"><span class="mini-avatar mini-i">D</span><span class="mini-avatar mini-j">A</span><span class="mini-avatar mini-k">T</span><span class="mini-avatar mini-l">+2</span></div>
+              <span class="member-count">5 friends</span>
+              <span class="card-date">Dec 21</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="memory-strip" id="memory-strip">
+        <div class="memory-copy"><span class="memory-icon">📸</span><div><strong>Little throwback?</strong><span>Your past adventures are saved in Memories.</span></div></div>
+        <button class="text-button" data-view="history">See memories <span>→</span></button>
+      </section>
+      <section class="history-section hidden" id="history-section">
+        <div class="section-heading"><div><p class="eyebrow">THE GOOD OLD DAYS</p><h2>Your memories <span>💛</span></h2></div><span class="count-pill">2 completed</span></div>
+        <div class="hangout-grid history-grid">
+          <article class="hangout-card"><div class="card-image static-image history-image-one"><span class="card-topline"><span class="history-check">✓</span> SETTLED</span><span class="card-title">Movie Night</span><span class="card-bottom"><span>🍿 A classic</span><span>↗</span></span></div><div class="card-meta"><div class="avatar-stack"><span class="mini-avatar mini-a">A</span><span class="mini-avatar mini-b">P</span><span class="mini-avatar mini-c">K</span></div><span class="member-count">3 friends</span><span class="card-date">Nov 02</span></div></article>
+          <article class="hangout-card"><div class="card-image static-image history-image-two"><span class="card-topline"><span class="history-check">✓</span> SETTLED</span><span class="card-title">Birthday Bash</span><span class="card-bottom"><span>🎂 Main character day</span><span>↗</span></span></div><div class="card-meta"><div class="avatar-stack"><span class="mini-avatar mini-d">R</span><span class="mini-avatar mini-e">M</span><span class="mini-avatar mini-f">N</span></div><span class="member-count">5 friends</span><span class="card-date">Oct 18</span></div></article>
+        </div>
+      </section>
+
+      <section class="hangout-dashboard hidden" id="hangout-dashboard" aria-live="polite">
+        <button class="back-button" id="back-to-hub" type="button"><span aria-hidden="true">←</span> All hangouts</button>
+        <div class="hangout-hero" id="hangout-hero"><div class="hero-shade"></div><div class="hero-content"><span class="hero-status"><span class="status-dot"></span> ACTIVE HANGOUT</span><h1 id="detail-title">Cafe Hop &amp; Brunch</h1><p id="detail-subtitle">A little catch-up, a lot of coffee ☕</p><div class="hero-meta"><span id="detail-date">Today</span><span>·</span><span id="detail-member-count">4 friends</span></div></div><span class="hero-doodle" aria-hidden="true">✳</span></div>
+        <div class="detail-heading"><div><p class="eyebrow">YOUR HANGOUT AT A GLANCE</p><h2>The good stuff <span>✨</span></h2></div><span class="detail-date-pill" id="detail-date-pill">☀ Today</span></div>
+        <div class="summary-grid"><article class="summary-card spend-card"><span class="summary-icon">🧾</span><span class="summary-label">TOTAL SPENT</span><strong id="detail-total">₹0</strong><small>Across <span id="detail-expense-count">0</span> expenses</small></article><article class="summary-card share-card"><span class="summary-icon">🫶</span><span class="summary-label">YOUR FAIR SHARE</span><strong id="detail-share">₹0</strong><small>Split with <span id="detail-member-short">0</span> friends</small></article><article class="summary-card balance-card"><span class="summary-icon">💸</span><span class="summary-label">YOU'VE PAID</span><strong id="detail-paid">₹0</strong><small id="detail-balance-note">Looking good so far</small></article></div>
+        <div class="detail-columns"><section class="detail-panel contributions-panel"><div class="panel-heading"><div><p class="eyebrow">THE CREW</p><h2>Contributions</h2></div><button class="text-button" data-action="members">All members <span>→</span></button></div><div id="contribution-list" class="contribution-list"></div><div class="contribution-foot"><span>Everyone's pitching in <span>💚</span></span><span id="contribution-total">₹0</span></div></section><section class="detail-panel activity-panel"><div class="panel-heading"><div><p class="eyebrow">FRESH FROM THE CREW</p><h2>Recent activity</h2></div><button class="text-button" data-action="activity">See all <span>→</span></button></div><div id="recent-activity" class="activity-list"></div></section></div>
+        <div class="quick-actions"><div><p class="eyebrow">KEEP THE GOOD TIMES GOING</p><strong>What's next?</strong></div><button class="quick-action primary-action" data-action="add-expense"><span>＋</span><span><b>Add an expense</b><small>Log a shared cost</small></span><i>→</i></button><button class="quick-action" data-action="settle"><span>↔</span><span><b>Settle up</b><small>See who owes whom</small></span><i>→</i></button></div>
+      </section>
+      <footer class="page-footer"><span>Made for the moments that matter</span><span>✳ COSTCREW</span></footer>
+      <section class="profile-page hidden" id="profile-page" aria-labelledby="profile-heading">
+        <button class="back-button" id="profile-back" type="button"><span aria-hidden="true">&#8592;</span> Back to your space</button>
+        <div class="profile-page-heading"><p class="eyebrow">YOUR LITTLE CORNER</p><h1 id="profile-heading">Your profile <span>&#128155;</span></h1><p>Make CostCrew feel a little more like you.</p></div>
+        <div class="profile-layout">
+          <section class="profile-card profile-identity-card"><div class="profile-cover"><span>&#10033;</span><span>&#9729;</span><span>&#10022;</span></div><div class="profile-identity"><div class="profile-large-avatar avatar-you" id="profile-large-avatar">S</div><div><h2 id="profile-display-name">Sam</h2><p id="profile-display-email">Your personal space</p></div></div><div class="profile-mini-stats"><div><strong id="profile-hangout-count">3</strong><span>hangouts</span></div><div><strong>5</strong><span>memories</span></div><div><strong>&#10024;</strong><span>good vibes</span></div></div><p class="profile-note">&ldquo;The best memories are the ones we make together.&rdquo;</p></section>
+          <section class="profile-card profile-settings-card"><div class="panel-heading"><div><p class="eyebrow">THE BASICS</p><h2>Your details</h2></div><span class="settings-sticker">&#129668;</span></div><form id="profile-form" class="profile-form"><label for="profile-name">What should we call you?</label><input id="profile-name" name="name" maxlength="32" value="Sam" required><label for="profile-email">Email address <span>(optional)</span></label><input id="profile-email" name="email" type="email" placeholder="you@example.com"><button class="submit-button" type="submit">Save my details <span>&#8594;</span></button></form></section>
+          <section class="profile-card preferences-card"><div class="panel-heading"><div><p class="eyebrow">MAKE YOURSELF AT HOME</p><h2>Preferences</h2></div><span class="settings-sticker">&#127912;</span></div><div class="preference-row"><span class="preference-icon">&#127769;</span><span class="preference-copy"><strong>Display theme</strong><small>Pick the look that feels right</small></span><div class="theme-choice" role="group" aria-label="Display theme"><button type="button" data-theme-choice="light" aria-pressed="true">Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button></div></div><div class="preference-row"><span class="preference-icon">&#128241;</span><span class="preference-copy"><strong>Install CostCrew</strong><small>Add the app to your home screen</small></span><span class="preference-badge">PWA ready</span></div></section>
+          <section class="profile-card about-card"><span class="about-icon">&#128140;</span><div><strong>Made for the moments that matter</strong><p>CostCrew helps your crew share the costs and keep the memories.</p></div><span class="about-brand">COSTCREW &#10033;</span></section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="mobile-nav-item active" data-view="home"><span>⌂</span><small>Home</small></button>
+    <button class="mobile-nav-item" data-action="new"><span>＋</span><small>New plan</small></button>
+    <button class="mobile-nav-item" data-view="history"><span>▣</span><small>Memories</small></button>
+    <button class="mobile-nav-item" data-action="profile"><span>☺</span><small>Me</small></button>
+  </nav>
+
+  <dialog class="create-dialog" id="create-dialog">
+    <form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close">×</button></form>
+    <div class="dialog-heading"><span class="dialog-sparkle">✦</span><p class="eyebrow">LET'S MAKE A PLAN</p><h2>New hangout<span>!</span></h2><p>Every good memory starts somewhere.</p></div>
+    <form id="create-form" class="create-form">
+      <label for="hangout-title">What are we calling it?</label>
+      <input id="hangout-title" name="title" type="text" maxlength="48" placeholder="e.g. Sunday brunch crew" required>
+      <div class="form-two-col">
+        <div><label for="hangout-date">When's the plan?</label><input id="hangout-date" name="date" type="date"></div>
+        <div><label for="hangout-cover">Add a cover photo <span>(optional)</span></label><label class="upload-control" for="hangout-cover"><span>＋</span><span id="upload-label">Choose a photo</span></label><input class="file-input" id="hangout-cover" type="file" accept="image/*"></div>
+      </div>
+      <div class="cover-preview hidden" id="cover-preview"><img id="cover-preview-img" alt="Selected cover preview"><button type="button" id="remove-cover">Remove photo ×</button></div>
+      <button class="submit-button" type="submit">Create hangout <span>→</span></button>
+      <p class="form-footnote">You can add your crew right after this. ✨</p>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

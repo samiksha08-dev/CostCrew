@@ -1,0 +1,12 @@
+{
+  "name": "CostCrew — Make memories, not spreadsheets",
+  "short_name": "CostCrew",
+  "description": "A fun space to plan hangouts and share expenses with friends.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eff9f6",
+  "theme_color": "#eff9f6",
+  "icons": [
+    { "src": "assets/costcrew-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
